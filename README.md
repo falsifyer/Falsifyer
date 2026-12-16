@@ -28,6 +28,7 @@ decision.
 
 ### /// SELECTED WORK
 
+- **[Defensible-CTI](https://github.com/Falsifyer/Defensible-CTI)** — A Python toolkit for testing threat-intelligence judgements. Run `make demo` to follow a fictional case from an intelligence requirement to a shareable report.
 - **CTI writing** — open-source, confidence-graded actor profiles and structured assessments: [the method behind the tooling](https://martineliseo.es/from-source-to-a-defensible-judgement/).
 - **Method & requirements** — how the analysis is graded, reviewed and corrected ([method](https://martineliseo.es/method/)) and the standing requirements it answers ([requirements](https://martineliseo.es/requirements/)).
 - **CTI knowledge corpus** — a working corpus on the intelligence cycle, tradecraft standards and sharing formats *(currently private)*.
